@@ -10,7 +10,7 @@
     },
 
     // Use 'forwardPorts' to make a list of ports inside the container available locally.
-    "forwardPorts": [8081, 3000],
+    "forwardPorts": [8081, 3000, 5173],
   "customizations": {
     "vscode": {
       "extensions": [
