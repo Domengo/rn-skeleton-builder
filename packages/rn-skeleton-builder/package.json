@@ -1,0 +1,25 @@
+{
+  "name": "rn-skeleton-builder",
+  "version": "0.1.0",
+  "private": false,
+  "main": "dist/index.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format cjs,esm --sourcemap",
+    "dev": "tsup src/index.ts --watch"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "tsup": "^8.5.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-native": "^0.81.0",
+    "typescript": "~5.8.3"
+  }
+}

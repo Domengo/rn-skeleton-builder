@@ -1,0 +1,7 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/rn-skeleton-builder" },
+    { "path": "apps/web" }
+  ]
+}

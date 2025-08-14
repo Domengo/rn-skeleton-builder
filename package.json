@@ -1,0 +1,40 @@
+{
+  "name": "rn-skeleton-builder-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "pnpm --filter rn-skeleton-builder-web dev",
+    "build:pkg": "pnpm --filter rn-skeleton-builder build",
+    "dev:pkg": "pnpm --filter rn-skeleton-builder dev",
+    "build": "pnpm run -r build",
+    "test": "pnpm run -r test",
+    "lint": "pnpm run -r lint",
+    "clean": "pnpm run -r clean",
+    "format": "pnpm run -r format",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.1.4",
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "@typescript-eslint/eslint-plugin": "^8.39.1",
+    "@typescript-eslint/parser": "^8.39.1",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-native": "^5.0.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.6.2",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": ">=20.19.4",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@10.12.4"
+}
