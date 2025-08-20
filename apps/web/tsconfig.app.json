@@ -25,5 +25,11 @@
 		"noUncheckedSideEffectImports": true
 	},
 	"references": [{ "path": "../../packages/rn-skeleton-builder" }],
-	"include": ["src"]
+	"include": [
+		"src",
+		"src/types",
+		"../../packages/rn-skeleton-builder/src/",
+		"../../packages/rn-skeleton-builder/dist/",
+		"../../packages/rn-skeleton-builder/src/generator/generateExpoSkeletonCode.ts"
+	]
 }

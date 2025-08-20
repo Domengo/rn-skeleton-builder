@@ -5,6 +5,11 @@
 		"strict": true,
 		"skipLibCheck": true,
 		"esModuleInterop": true,
-		"forceConsistentCasingInFileNames": true
+		"forceConsistentCasingInFileNames": true,
+		"baseUrl": ".",
+		"paths": {
+			"rn-skeleton-builder": ["packages/rn-skeleton-builder/src"],
+			// "react-native": ["node_modules/@types/react-native"]
+		}
 	}
 }
